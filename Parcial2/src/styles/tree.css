@@ -1,0 +1,108 @@
+.tree-container {
+  display: flex;
+  min-height: 100svh;
+  width: 100%;
+}
+
+.tree-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 32px;
+  box-sizing: border-box;
+}
+
+.tree-panel {
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.tree-panel h2 {
+  margin-bottom: 10px;
+}
+
+.tree-usuario {
+  margin-bottom: 14px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.tree-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tree-botones {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tree-seleccionado {
+  margin-top: 10px;
+  color: var(--text-h);
+  font-size: 15px;
+}
+
+.tree-sidebar {
+  width: 340px;
+  border-left: 1px solid var(--border);
+  background-color: rgba(0, 0, 0, 0.08);
+  padding: 24px 18px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.tree-sidebar h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  color: var(--text-h);
+  font-size: 18px;
+}
+
+.tree-vacio {
+  color: var(--text);
+  font-size: 14px;
+  text-align: left;
+}
+
+/* nodos del árbol */
+.tree-node {
+  margin-top: 8px;
+  text-align: left;
+}
+
+.tree-node-label {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.2s ease;
+  color: var(--text-h);
+}
+
+.tree-node-label:hover {
+  background-color: var(--accent-bg);
+}
+
+.tree-node-label.selected {
+  background-color: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+}
+
+.tree-children {
+  margin-left: 22px;
+  margin-top: 4px;
+  border-left: 1px solid var(--border);
+  padding-left: 10px;
+}
