@@ -31,8 +31,8 @@ function App() {
   return (
     <main className="app">
       <header className="header">
-        <h1>Mini Spotify Educativo</h1>
-        <p>Buscador, ranking y recomendaciones usando estructuras de datos.</p>
+        <h1>Spotify Education</h1>
+        <p>Buscador, ranking y recomendaciones de tus canciones favoritas.</p>
 
         <button className="boton-agregar" onClick={abrirModal}>
           + Agregar canción

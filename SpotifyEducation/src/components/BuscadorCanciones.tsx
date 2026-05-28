@@ -31,7 +31,7 @@ export function BuscadorCanciones(props: Props) {
 
   return (
     <section className="card">
-      <h2>Buscador predictivo</h2>
+      <h2>Buscador</h2>
 
       <div className="buscador">
         <input
